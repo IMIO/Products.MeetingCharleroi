@@ -2,7 +2,7 @@ Products.MeetingCharleroi Changelog
 ===================================
 
 
-4.2.7 (unreleased)
+4.2.7 (2026-12-16)
 ------------------
 
 - Re-sync `meetingitem_view.pt` following changes in `Products.PloneMeeting`
